@@ -172,4 +172,4 @@ Feel free to explore my projects and connect with me for opportunities, collabor
 
 ---
 
-⭐ If you find my work interesting, feel free to explore my repositories and follow my development journey...
+⭐ If you find my work interesting, feel free to explore my repositories and follow my development journey.
